@@ -1,0 +1,10 @@
+# A second example course file.
+COURSE|STAT-EX|Introduction to Statistics|Describing data with averages and spread
+
+NOTE|Averages|Mean, median and mode|The mean is the sum of the values divided by their number. The median is the middle value of the sorted data. The mode is the most frequent value.
+NOTE|Spread|Variance and standard deviation|Variance measures the average squared distance from the mean. The standard deviation is its square root and uses the same unit as the data.
+
+NUM|Averages|What is the mean of 4, 8 and 12?|8|(4 + 8 + 12) / 3 = 8.
+NUM|Averages|What is the median of 3, 9, 4, 10 and 5?|5|Sorted: 3, 4, 5, 9, 10. The middle value is 5.
+MCQ|Averages|Which measure is least affected by one extreme value?|Mean;Median;Range|B|The median depends on the middle position.
+TF|Spread|A standard deviation can be negative.|false|It is the square root of a variance, so it is zero or positive.

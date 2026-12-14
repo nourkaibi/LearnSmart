@@ -1,0 +1,228 @@
+# LearnSmart programme file: Tunis Business School (BSBA).
+# Course codes and names from the TBS Handbook 2023-2024 (Appendix II and section 2.4).
+# Lines:
+#   SCHOOL|code|name
+#   LEVELS|names separated by ;          SEMESTERS|names separated by ;
+#   CHOOSE_FROM|level number from which a major and a minor are chosen
+#   MAJOR|code|name                      MINOR|code|name   (a minor without a MAJOR line is minor-only)
+#   COURSE|level|semester|scope|code|title          (ticked by default)
+#   OPTION|level|semester|scope|code|title|note     (an elective or option, not ticked by default)
+# Scope: ALL, MAJOR:x, MINOR:x (any major) or MINOR:x@y (minor x for major y; used instead of MINOR:x).
+SCHOOL|TBS|Tunis Business School
+LEVELS|Freshman;Sophomore;Junior;Senior
+SEMESTERS|Semester 1 (Fall);Semester 2 (Spring)
+CHOOSE_FROM|3
+MAJOR|ACCT|Accounting
+MAJOR|BA|Business Analytics
+MAJOR|FIN|Finance
+MAJOR|IT|Information Technology
+MAJOR|MRK|Marketing
+MINOR|ACCT|Accounting
+MINOR|BA|Business Analytics
+MINOR|FIN|Finance
+MINOR|IT|Information Technology
+MINOR|IBE|International Business Economics
+MINOR|MRK|Marketing
+
+# ---------- Freshman ----------
+COURSE|1|1|ALL|NBC 100|Intensive General English
+COURSE|1|1|ALL|NBC 101|Debating Skills
+COURSE|1|1|ALL|NBC 110|French I
+COURSE|1|1|ALL|CS 100|Algorithms and Initiation to Programming
+COURSE|1|1|ALL|BCOR 100|TBS Organization Seminar
+COURSE|1|1|ALL|BCOR 110|Calculus for Business
+COURSE|1|1|ALL|BCOR 120|Principles of Management
+COURSE|1|2|ALL|BCOR 111|Linear Algebra for Business
+COURSE|1|2|ALL|BCOR 130|Financial Accounting
+COURSE|1|2|ALL|BCOR 140|Introduction to Microeconomics
+COURSE|1|2|ALL|BCOR 150|Probability and Statistics for Business I
+COURSE|1|2|ALL|CS 120|Database Design and Management
+COURSE|1|2|ALL|NBC 120|English Communication Skills
+COURSE|1|2|ALL|NBC 130|French II
+
+# ---------- Sophomore ----------
+COURSE|2|1|ALL|BCOR 225|Managerial Accounting
+COURSE|2|1|ALL|BCOR 240|Introduction to Macroeconomics
+COURSE|2|1|ALL|BCOR 250|Probability and Statistics for Business II
+COURSE|2|1|ALL|BCOR 270|Business Law
+COURSE|2|1|ALL|NBC 200|Business English
+COURSE|2|1|ALL|CS 200|Web Development
+COURSE|2|2|ALL|BCOR 200|Introduction to Management of Information Systems
+COURSE|2|2|ALL|BCOR 210|Fundamentals of Marketing
+COURSE|2|2|ALL|BCOR 230|Business Optimization
+COURSE|2|2|ALL|BCOR 260|Principles of Finance
+COURSE|2|2|ALL|CS 220|Object-Oriented Programming (OOP with Java)
+COURSE|2|2|ALL|NBC 210|Technical Writing
+
+# ---------- Junior and Senior: every major ----------
+COURSE|3|2|ALL|NBC 300|Reporting Skills
+
+# ---------- Major: Accounting ----------
+COURSE|3|1|MAJOR:ACCT|ACCT 300|Advanced Managerial Accounting
+COURSE|3|1|MAJOR:ACCT|ACCT 305|Intermediate Accounting I
+COURSE|3|1|MAJOR:ACCT|ACCT 310|Financial Statements Analysis
+COURSE|3|1|MAJOR:ACCT|ACCT 335|Taxation I
+COURSE|3|2|MAJOR:ACCT|ACCT 320|Intermediate Accounting II
+COURSE|3|2|MAJOR:ACCT|ACCT 330|Accounting Information Systems
+COURSE|3|2|MAJOR:ACCT|ACCT 340|Accounting Technology and Bookkeeping
+COURSE|3|2|MAJOR:ACCT|ACCT 370|Taxation II
+COURSE|4|1|MAJOR:ACCT|ACCT 400|Advanced Accounting
+COURSE|4|1|MAJOR:ACCT|ACCT 410|Auditing
+COURSE|4|1|MAJOR:ACCT|ACCT 425|Special Topics in Accounting
+COURSE|4|1|MAJOR:ACCT|ACCT 430|Taxation III
+COURSE|4|2|MAJOR:ACCT|ACCT 498|Senior Project
+OPTION|4|2|MAJOR:ACCT|ACCT 499|Internship|Option I, instead of the senior project and two electives
+
+# ---------- Major: Business Analytics ----------
+COURSE|3|1|MAJOR:BA|BA 300|Decision and Game Theory
+COURSE|3|1|MAJOR:BA|BA 305|Production and Operations Management
+COURSE|3|1|MAJOR:BA|BA 340|Data Analysis
+COURSE|3|1|MAJOR:BA|BA 350|Econometrics
+COURSE|3|2|MAJOR:BA|BA 310|Operations Research
+COURSE|3|2|MAJOR:BA|BA 320|Time Series Analysis
+COURSE|3|2|MAJOR:BA|BA 351|Advanced Econometrics
+COURSE|3|2|MAJOR:BA|BA 360|Business Data Mining
+COURSE|4|1|MAJOR:BA|BA 400|Project Management
+COURSE|4|1|MAJOR:BA|BA 410|Network Analysis
+COURSE|4|1|MAJOR:BA|BA 420|Supply Chain Management
+COURSE|4|1|MAJOR:BA|BA 450|Decision Support Systems
+COURSE|4|2|MAJOR:BA|BA 498|Senior Project
+OPTION|4|2|MAJOR:BA|BA 499|Internship|Option I, instead of the senior project and two electives
+
+# ---------- Major: Finance ----------
+COURSE|3|1|MAJOR:FIN|ACCT 310|Financial Statements Analysis
+COURSE|3|1|MAJOR:FIN|FIN 300|Corporate Finance
+COURSE|3|1|MAJOR:FIN|FIN 350|Financial Markets
+COURSE|3|1|MAJOR:FIN|BA 350|Econometrics
+COURSE|3|2|MAJOR:FIN|FIN 320|Management of Financial Institutions
+COURSE|3|2|MAJOR:FIN|FIN 330|Derivative Securities
+COURSE|3|2|MAJOR:FIN|FIN 360|Investments and Portfolio Management
+OPTION|3|2|MAJOR:FIN|FIN 310|Money and Banking|Elective I (choose one)
+OPTION|3|2|MAJOR:FIN|FIN 380|Ethical and Professional Standards|Elective I (choose one)
+OPTION|3|2|MAJOR:FIN|FIN 430|Islamic Finance|Elective I (choose one)
+OPTION|3|2|MAJOR:FIN|FIN 480|Dynamic Asset Pricing Theory|Elective I (choose one)
+COURSE|4|1|MAJOR:FIN|FIN 420|Financial Modeling in Excel
+COURSE|4|1|MAJOR:FIN|FIN 440|Advanced Corporate Finance
+COURSE|4|1|MAJOR:FIN|FIN 450|Financial Risk Management
+OPTION|4|1|MAJOR:FIN|FIN 410|International Financial Management|Elective II (choose one)
+OPTION|4|1|MAJOR:FIN|FIN 455|Insurance Products|Elective II (choose one)
+OPTION|4|1|MAJOR:FIN|FIN 490|Special Topics in Finance|Elective II (choose one)
+COURSE|4|2|MAJOR:FIN|FIN 498|Senior Project
+OPTION|4|2|MAJOR:FIN|FIN 499|Internship|Option I, instead of the senior project and two electives
+
+# ---------- Major: Information Technology ----------
+COURSE|3|1|MAJOR:IT|IT 300|Business Intelligence and Database Management
+COURSE|3|1|MAJOR:IT|IT 320|Object-Oriented Programming
+COURSE|3|1|MAJOR:IT|IT 325|Web Services
+COURSE|3|1|MAJOR:IT|IT 350|System Administration
+COURSE|3|2|MAJOR:IT|IT 310|Networking Fundamentals
+COURSE|3|2|MAJOR:IT|IT 360|Information Systems Assurance and Security
+COURSE|3|2|MAJOR:IT|IT 370|Advanced Programming
+COURSE|3|2|MAJOR:IT|IT 385|Artificial Intelligence
+COURSE|4|1|MAJOR:IT|IT 400|Management of IT Projects
+COURSE|4|1|MAJOR:IT|IT 430|Machine Learning
+COURSE|4|1|MAJOR:IT|IT 440|Blockchain Development
+COURSE|4|1|MAJOR:IT|IT 460|Cloud Computing Technologies and Economic Models
+COURSE|4|2|MAJOR:IT|IT 498|Senior Project
+OPTION|4|2|MAJOR:IT|IT 499|Internship|Option I, instead of the senior project and two electives
+
+# ---------- Major: Marketing ----------
+COURSE|3|1|MAJOR:MRK|BA 305|Production and Operations Management
+COURSE|3|1|MAJOR:MRK|MRK 300|Consumer Behavior
+COURSE|3|1|MAJOR:MRK|MRK 310|Marketing Communications
+COURSE|3|1|MAJOR:MRK|MRK 320|International Marketing
+COURSE|3|2|MAJOR:MRK|MRK 305|Product Management
+COURSE|3|2|MAJOR:MRK|MRK 330|Marketing Channels
+COURSE|3|2|MAJOR:MRK|MRK 340|Digital Marketing
+COURSE|3|2|MAJOR:MRK|MRK 370|Sales Management
+COURSE|4|1|MAJOR:MRK|MRK 400|Marketing Research
+COURSE|4|1|MAJOR:MRK|MRK 420|Services Marketing
+COURSE|4|1|MAJOR:MRK|MRK 430|Brand Management
+COURSE|4|1|MAJOR:MRK|MRK 440|Strategic Marketing Management
+COURSE|4|2|MAJOR:MRK|MRK 498|Senior Project
+OPTION|4|2|MAJOR:MRK|MRK 499|Internship|Option I, instead of the senior project and two electives
+
+# ---------- Senior electives (Appendix I, all majors, semester 2) ----------
+OPTION|4|2|ALL|ACCT 440|Law for Accountants and Other Professionals|Senior elective
+OPTION|4|2|ALL|ACCT 450|Tunisian Accounting System|Senior elective
+OPTION|4|2|ALL|BA 351|Advanced Econometrics|Senior elective
+OPTION|4|2|ALL|FIN 380|Ethical and Professional Standards|Senior elective
+OPTION|4|2|ALL|FIN 430|Islamic Finance|Senior elective
+OPTION|4|2|ALL|FIN 480|Dynamic Asset Pricing Theory|Senior elective
+OPTION|4|2|ALL|FIN 490|Special Topics in Finance|Senior elective
+OPTION|4|2|ALL|IT 410|Standards for IT Project Management|Senior elective
+OPTION|4|2|ALL|IT 450|Integrated Development Environment|Senior elective
+OPTION|4|2|ALL|IT 490|Special Topics in IT|Senior elective
+OPTION|4|2|ALL|IT 491|Special Topics II in IT: Internet of Things|Senior elective
+
+# ---------- Minor: Accounting ----------
+COURSE|3|1|MINOR:ACCT|ACCT 300|Advanced Managerial Accounting
+COURSE|3|1|MINOR:ACCT|ACCT 305|Intermediate Accounting I
+COURSE|3|2|MINOR:ACCT|ACCT 320|Intermediate Accounting II
+COURSE|4|1|MINOR:ACCT|ACCT 335|Taxation I
+COURSE|4|1|MINOR:ACCT|ACCT 400|Advanced Accounting
+
+# ---------- Minor: Business Analytics (depends on the major) ----------
+COURSE|3|1|MINOR:BA@ACCT|BA 340|Data Analysis
+COURSE|3|1|MINOR:BA@ACCT|BA 350|Econometrics
+COURSE|3|2|MINOR:BA@ACCT|BA 320|Time Series Analysis
+COURSE|4|1|MINOR:BA@ACCT|BA 300|Decision and Game Theory
+COURSE|4|1|MINOR:BA@ACCT|BA 420|Supply Chain Management
+COURSE|3|1|MINOR:BA@FIN|BA 300|Decision and Game Theory
+COURSE|3|1|MINOR:BA@FIN|BA 340|Data Analysis
+COURSE|3|2|MINOR:BA@FIN|BA 360|Business Data Mining
+COURSE|4|1|MINOR:BA@FIN|BA 320|Time Series Analysis
+COURSE|4|1|MINOR:BA@FIN|BA 420|Supply Chain Management
+COURSE|3|1|MINOR:BA@IT|BA 340|Data Analysis
+COURSE|3|1|MINOR:BA@IT|BA 350|Econometrics
+COURSE|3|2|MINOR:BA@IT|BA 320|Time Series Analysis
+COURSE|4|1|MINOR:BA@IT|BA 300|Decision and Game Theory
+COURSE|4|1|MINOR:BA@IT|BA 420|Supply Chain Management
+COURSE|3|1|MINOR:BA@MRK|BA 340|Data Analysis
+COURSE|3|1|MINOR:BA@MRK|BA 350|Econometrics
+COURSE|3|2|MINOR:BA@MRK|BA 360|Business Data Mining
+COURSE|4|1|MINOR:BA@MRK|BA 300|Decision and Game Theory
+COURSE|4|1|MINOR:BA@MRK|BA 420|Supply Chain Management
+
+# ---------- Minor: Finance (depends on the major) ----------
+COURSE|3|1|MINOR:FIN|FIN 300|Corporate Finance
+COURSE|3|1|MINOR:FIN|FIN 350|Financial Markets
+COURSE|3|2|MINOR:FIN|FIN 360|Investments and Portfolio Management
+COURSE|4|1|MINOR:FIN|FIN 410|International Financial Management
+COURSE|4|1|MINOR:FIN|FIN 440|Advanced Corporate Finance
+COURSE|3|1|MINOR:FIN@BA|FIN 300|Corporate Finance
+COURSE|3|1|MINOR:FIN@BA|FIN 350|Financial Markets
+COURSE|3|2|MINOR:FIN@BA|FIN 360|Investments and Portfolio Management
+COURSE|4|1|MINOR:FIN@BA|FIN 410|International Financial Management
+COURSE|4|1|MINOR:FIN@BA|ACCT 310|Financial Statements Analysis
+COURSE|3|1|MINOR:FIN@IT|FIN 300|Corporate Finance
+COURSE|3|1|MINOR:FIN@IT|FIN 350|Financial Markets
+COURSE|3|2|MINOR:FIN@IT|FIN 360|Investments and Portfolio Management
+COURSE|4|1|MINOR:FIN@IT|FIN 410|International Financial Management
+COURSE|4|1|MINOR:FIN@IT|FIN 420|Financial Modeling in Excel
+
+# ---------- Minor: Information Technology (depends on the major) ----------
+COURSE|3|1|MINOR:IT|IT 300|Business Intelligence and Database Management
+COURSE|3|1|MINOR:IT|IT 350|System Administration (Linux)
+COURSE|3|2|MINOR:IT|IT 360|Information Systems Assurance and Security
+COURSE|4|1|MINOR:IT|IT 320|Object-Oriented Programming
+COURSE|4|1|MINOR:IT|IT 400|Management of IT Projects
+COURSE|3|1|MINOR:IT@BA|IT 300|Business Intelligence and Database Management
+COURSE|3|1|MINOR:IT@BA|IT 350|System Administration (Linux)
+COURSE|3|2|MINOR:IT@BA|IT 360|Information Systems Assurance and Security
+COURSE|4|1|MINOR:IT@BA|IT 320|Object-Oriented Programming
+COURSE|4|1|MINOR:IT@BA|IT 325|Web Services
+
+# ---------- Minor: International Business Economics (minor only) ----------
+COURSE|3|1|MINOR:IBE|ECO 300|International Trade Theory and Policy
+COURSE|3|1|MINOR:IBE|ECO 310|International and Global Politics
+COURSE|3|2|MINOR:IBE|ECO 320|Political Economy of Development
+COURSE|4|1|MINOR:IBE|ECO 400|International Political Economy
+COURSE|4|1|MINOR:IBE|ECO 410|International Financial Economics
+
+# ---------- Minor: Marketing ----------
+COURSE|3|1|MINOR:MRK|MRK 300|Consumer Behavior
+COURSE|3|1|MINOR:MRK|MRK 320|International Marketing
+COURSE|3|2|MINOR:MRK|MRK 340|Digital Marketing
+COURSE|4|1|MINOR:MRK|MRK 400|Marketing Research
+COURSE|4|1|MINOR:MRK|MRK 420|Services Marketing

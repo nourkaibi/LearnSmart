@@ -1,0 +1,16 @@
+# Example course file. Lines starting with # are ignored.
+# Do not use the | character inside a text. In MCQ lines, ; separates the options.
+# A QUIZ line starts a new quiz, so one course can have several quizzes.
+
+COURSE|MKT-EX|Principles of Marketing|Customers, the marketing mix and segmentation
+
+NOTE|Marketing mix|The four Ps|The marketing mix is made of product, price, place and promotion. The four decisions should support the same positioning.
+NOTE|Segmentation|Segmentation, targeting and positioning|Segmentation divides a market into groups with similar needs. Targeting selects the groups to serve. Positioning defines how the offer should be seen by them.
+
+QUIZ|Marketing mix
+MCQ|Marketing mix|Which of these is one of the four Ps?|Profit;Place;Planning;People|B|The four Ps are product, price, place and promotion.
+TF|Marketing mix|Distribution decisions belong to the Place element.|true|Place covers how the product reaches customers.
+
+QUIZ|Segmentation
+MCQ|Segmentation|Which step comes first?|Positioning;Targeting;Segmentation|C|A market is segmented before segments are chosen.
+TF|Segmentation|Targeting means dividing the market into groups.|false|Dividing the market is segmentation; targeting selects groups.
